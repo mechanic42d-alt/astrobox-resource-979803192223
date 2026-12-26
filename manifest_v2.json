@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.1",
+      "versionCode" : 65537
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "以港式老招牌为灵感，朱红宋体配靛蓝大字，米白纸纹与双色细边衬出复古印刷质感。四枚圆印串起月日，寄意时来运转。\n\n上排显示小时，下排显示分钟，中间圆印从左至右显示月份与日期。时间和日期随系统更新。开启息屏显示后，保留时间，圆印内显示时来运转。",
+    "icon" : "media/icon.png",
+    "id" : "979803192223",
+    "name" : "时来运转",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
